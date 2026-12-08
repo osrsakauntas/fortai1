@@ -1,0 +1,25 @@
+name: EldoriaFronts
+version: 1.0.0
+main: lt.eldoria.fronts.EldoriaFronts
+api-version: '1.20'
+author: Kodari
+depend: [RaceBorderProgression]
+softdepend: [Professions]
+commands:
+  fortai:
+    description: Eldoria rasių fortai, prekyba ir administravimas
+    usage: /fortai
+    aliases: [fortas]
+permissions:
+  eldoriafronts.admin:
+    description: Visa fortų GUI, teritorijų, NPC, parduotuvių ir rasės arsenalo administracija
+    default: op
+  eldoriafronts.leader:
+    description: Atsiimti smaragdus iš rasės fondo ir pasiimti arsenalo daiktus
+    default: op
+  eldoriafronts.profession.wizard:
+    description: Būrėjo profesijos žyma, tik jei Professions API neprieinamas
+    default: false
+  eldoriafronts.profession.alchemist:
+    description: Alchemiko profesijos žyma, tik jei Professions API neprieinamas
+    default: false

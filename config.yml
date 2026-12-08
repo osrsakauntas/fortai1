@@ -1,0 +1,23 @@
+prefix: '&5✦ &dFortai &8» &7'
+title: '&5✦ &fEldoria fortai'
+capture-seconds: 300
+control-seconds: 10800
+abandon-seconds: 30
+contract-seconds: 1800
+smith-buff-seconds: 900
+weapon-polish-damage: 2.0
+reinforcement-reduction: 0.08
+upgrade-damage: 1.0
+upgrade-reduction: 0.03
+quest-bonus-two-fronts: 0.05
+quest-bonus-three-fronts: 0.10
+supply-crate-cooldown-seconds: 10800
+npc-denied: '&dPrieiga uždrausta. &7Šiuo metu šį fortą valdo kita rasė. Grįžk, kai tavo rasė atgaus teritoriją.'
+economy-version: 2
+# Valiuta: EMERALD; 1 EMERALD_BLOCK = 9 smaragdai. Vault nereikalingas.
+# Prekyba tik tiesiogiai paspaudus forto NPC, prekių GUI lange.
+# Brangesni pasiūlymai reikalauja smaragdų blokų (prireikus ir smaragdų).
+# Vieno pirkimo riba: 1152 smaragdai; supirkimo: 576 smaragdai.
+# Kaina virš 576 (supirkimui virš 64) apvalinama aukštyn iki 9 kartotinio.
+# Neįrašytoms prekėms naudojamos naujos subalansuotos smaragdų kainos.
+shops: {}
